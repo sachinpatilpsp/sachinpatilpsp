@@ -3,8 +3,8 @@
 | Found | Where | What |
 | :-- | :-- | :-- |
 | **[CVE-2026-7461](https://aws.amazon.com/security/security-bulletins/2026-024-aws/)** | Amazon ECS Agent for Windows | A username that ran commands as SYSTEM. High, CVSS 4.0: 7.5 |
-| **[CVE-2026-42043](https://github.com/advisories/GHSA-pmwg-cvhr-8vh7)** | Axios | Bypass of the fix for CVE-2025-62718 (SSRF). High, CVSS 7.2 |
-| **[CVE-2026-40931](https://github.com/advisories/GHSA-4c3q-x735-j3r5)** | compressing (npm) | Bypass of the fix for CVE-2026-24884 (path traversal). High, CVSS 8.4 |
+| **[CVE-2026-42043](https://github.com/advisories/GHSA-pmwg-cvhr-8vh7)** | Axios | Bypass of the fix for CVE-2025-62718 (SSRF). High, CVSS 7.2. Reported with [@IAMolofficial](https://github.com/IAMolofficial) |
+| **[CVE-2026-40931](https://github.com/advisories/GHSA-4c3q-x735-j3r5)** | compressing (npm) | Bypass of the fix for CVE-2026-24884 (path traversal). High, CVSS 8.4. Reported with [@IAMolofficial](https://github.com/IAMolofficial) |
 | **$8,000 bounty** | Microsoft Edge | Elevation of privilege |
 | **[Hall of Fame](https://msrc.microsoft.com/update-guide/acknowledgement/online)** | Microsoft MSRC | April, May and June 2026 |
 
